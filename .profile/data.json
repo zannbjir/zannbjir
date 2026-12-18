@@ -1,5 +1,5 @@
 {
- "key": "915caf35",
+ "key": "165adf14",
  "stars": 1,
  "contributions": 6707,
  "repos": 27,
@@ -125,9 +125,13 @@
    {
     "c": 32,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
