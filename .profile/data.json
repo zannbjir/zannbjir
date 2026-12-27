@@ -1,8 +1,8 @@
 {
- "key": "a31ecf93",
+ "key": "9c8eb8a",
  "stars": 1,
- "contributions": 7025,
- "repos": 27,
+ "contributions": 7027,
+ "repos": 28,
  "followers": 11,
  "languages": [
   [
@@ -103,7 +103,7 @@
   ],
   [
    {
-    "c": 32,
+    "c": 34,
     "day": 27,
     "today": true
    },
@@ -170,6 +170,15 @@
     "streaming-anime",
     "web-anime"
    ]
+  },
+  {
+   "name": "KonMIk-Extension",
+   "url": "https://github.com/zannbjir/KonMIk-Extension",
+   "text": "Dokumentasi cara pembuatan dan syarat kode untuk extension di KonMik",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
   },
   {
    "name": "Echo-Music",
